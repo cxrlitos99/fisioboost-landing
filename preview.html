@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tu nueva web — Vista previa personalizada</title>
+  <meta name="description" content="Vista previa personalizada de tu nueva web profesional" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="preview.css" />
+</head>
+<body>
+  <!-- Banner superior identificando que es una preview de FisioBoost -->
+  <div class="preview-banner">
+    <div class="container preview-banner-inner">
+      <span class="preview-flag">👋 Vista previa personalizada por <strong>FisioBoost</strong></span>
+      <a href="index.html" class="preview-home">Ver agencia →</a>
+    </div>
+  </div>
+
+  <!-- Página simulada de la clínica -->
+  <header class="clinic-nav">
+    <div class="container clinic-nav-inner">
+      <div class="clinic-logo">
+        <span class="clinic-mark">+</span>
+        <span class="clinic-name" id="clinic-name">Tu Clínica</span>
+      </div>
+      <nav class="clinic-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="#reservar" class="clinic-btn">Reservar cita</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero clínica -->
+    <section class="clinic-hero">
+      <div class="container clinic-hero-inner">
+        <div class="clinic-hero-text">
+          <span class="clinic-badge" id="clinic-city">📍 Tu zona</span>
+          <h1 id="clinic-headline">Tu salud, en las mejores manos</h1>
+          <p id="clinic-sub">
+            En <span id="clinic-name-2">Tu Clínica</span> tratamos lesiones,
+            dolor crónico y rehabilitación con métodos basados en evidencia.
+            Más de 10 años recuperando a pacientes como tú.
+          </p>
+          <div class="clinic-cta-row">
+            <a href="#reservar" class="clinic-btn clinic-btn-lg">Reservar cita online</a>
+            <a href="#servicios" class="clinic-btn clinic-btn-ghost">Ver servicios</a>
+          </div>
+          <div class="clinic-trust">
+            <div class="trust-item">
+              <strong>★ 4.9</strong>
+              <span>Google Reviews</span>
+            </div>
+            <div class="trust-item">
+              <strong>+1.500</strong>
+              <span>Pacientes tratados</span>
+            </div>
+            <div class="trust-item">
+              <strong>Col. nº 0000</strong>
+              <span>Profesional certificado</span>
+            </div>
+          </div>
+        </div>
+        <div class="clinic-hero-visual">
+          <div class="visual-card">
+            <div class="visual-row">
+              <span class="visual-dot dot-green"></span>
+              <span>Lunes 10:00 - Disponible</span>
+            </div>
+            <div class="visual-row">
+              <span class="visual-dot dot-amber"></span>
+              <span>Lunes 11:00 - Casi lleno</span>
+            </div>
+            <div class="visual-row visual-row-active">
+              <span class="visual-dot dot-green"></span>
+              <span>Lunes 12:30 - Disponible</span>
+            </div>
+            <div class="visual-row">
+              <span class="visual-dot dot-red"></span>
+              <span>Lunes 13:00 - Ocupado</span>
+            </div>
+            <button class="visual-btn">Reservar 12:30</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="clinic-section" id="servicios">
+      <div class="container">
+        <h2 class="clinic-section-title">Tratamientos</h2>
+        <div class="services-grid">
+          <div class="service">
+            <div class="service-icon">🦴</div>
+            <h3>Fisioterapia traumatológica</h3>
+            <p>Recuperación de lesiones deportivas, esguinces, contracturas y postoperatorios.</p>
+          </div>
+          <div class="service">
+            <div class="service-icon">💆</div>
+            <h3>Terapia manual y osteopatía</h3>
+            <p>Técnicas manuales avanzadas para tratar dolores cervicales, lumbares y articulares.</p>
+          </div>
+          <div class="service">
+            <div class="service-icon">⚡</div>
+            <h3>Punción seca y EPI</h3>
+            <p>Tratamientos basados en evidencia para tendinopatías y dolor muscular crónico.</p>
+          </div>
+          <div class="service">
+            <div class="service-icon">🤰</div>
+            <h3>Suelo pélvico</h3>
+            <p>Rehabilitación pre y postparto, incontinencia y disfunciones del suelo pélvico.</p>
+          </div>
+          <div class="service">
+            <div class="service-icon">🏃</div>
+            <h3>Readaptación deportiva</h3>
+            <p>Vuelta a la actividad física tras lesión. Trabajo con deportistas y aficionados.</p>
+          </div>
+          <div class="service">
+            <div class="service-icon">👶</div>
+            <h3>Pediatría</h3>
+            <p>Fisioterapia infantil, plagiocefalia, cólicos del lactante y desarrollo motor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipo -->
+    <section class="clinic-section clinic-section-alt" id="equipo">
+      <div class="container">
+        <h2 class="clinic-section-title">Tu equipo</h2>
+        <p class="clinic-section-sub">Profesionales colegiados con años de experiencia y formación continua.</p>
+        <div class="team-grid">
+          <div class="team-member">
+            <div class="team-avatar">JM</div>
+            <h4>Juan Martínez</h4>
+            <p class="team-role">Fisioterapeuta · Director clínico</p>
+            <p class="team-bio">15 años de experiencia. Especialidad en deportiva y traumatología.</p>
+          </div>
+          <div class="team-member">
+            <div class="team-avatar">AR</div>
+            <h4>Ana Ramírez</h4>
+            <p class="team-role">Fisioterapeuta · Suelo pélvico</p>
+            <p class="team-bio">10 años trabajando con mujeres en pre y postparto.</p>
+          </div>
+          <div class="team-member">
+            <div class="team-avatar">CL</div>
+            <h4>Carlos López</h4>
+            <p class="team-role">Fisioterapeuta · Pediatría</p>
+            <p class="team-bio">Especializado en plagiocefalia y desarrollo motor infantil.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="clinic-section" id="contacto">
+      <div class="container">
+        <h2 class="clinic-section-title">Cómo llegar</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <strong>📍 Dirección</strong>
+              <p id="clinic-address">Calle Principal, 1 — Tu Ciudad</p>
+            </div>
+            <div class="contact-item">
+              <strong>📞 Teléfono</strong>
+              <p id="clinic-phone">965 00 00 00</p>
+            </div>
+            <div class="contact-item">
+              <strong>🕒 Horario</strong>
+              <p>Lunes a viernes: 9:00 - 21:00<br />Sábados: 9:00 - 14:00</p>
+            </div>
+          </div>
+          <div class="contact-map">
+            <div class="map-placeholder">
+              🗺️ Mapa interactivo<br /><small>Aquí iría Google Maps</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="clinic-footer">
+    <div class="container">
+      <p>&copy; 2026 <span id="clinic-name-3">Tu Clínica</span>. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Banner cierre comercial -->
+  <div class="closing-banner">
+    <div class="container closing-banner-inner">
+      <div>
+        <strong>Esta es solo una vista previa.</strong>
+        <p>Imagina tu web real, con tus fotos, tus servicios reales, tu agenda integrada y posicionada en Google. Todo eso está incluido.</p>
+      </div>
+      <a href="index.html#contacto" class="closing-btn">Quiero mi web →</a>
+    </div>
+  </div>
+
+  <script src="preview.js" defer></script>
+</body>
+</html>
